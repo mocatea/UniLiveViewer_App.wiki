@@ -31,6 +31,7 @@
 FBX_UV・・・UnityChan / CandyRockStar / UnityChanSD  
 FBX_Bone・・・UnityChanSSU / UnityChanKAGURA  
 FBX_BlendShape・・・VketChan / VketChan-Furisode  
+VRM・・・I won't know until I check with Unity + UniVRM.
 
 ## Material Support Status
 
