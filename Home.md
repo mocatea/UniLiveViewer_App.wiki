@@ -54,7 +54,7 @@ Considering the load on the application, semi-transparency is not available at t
 If the display is not correct, please adjust the cut off slider from the preset edit screen.  
 
 ## Other  
-Model scaling・・・0.25～5.00倍  
+Model scaling・・・0.25～20.00倍  
 Audio speed・・・0.0～3.0倍  
 VMD Offset・・・0～20/s(0～1200/f)  
 Item Attachment Point(No restrictions)・・・Head、Chest、Hand_R、Hand_L、Spine   
